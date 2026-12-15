@@ -7,3 +7,5 @@ I struggled in building this one due to having to fine tweak features such as th
 Cosmetic elements weren't too hard to grasp. did struggle somewhat with how the stars function and how to render them in first.
 
 Project has overall helped me in understanding game creation via P5.JS. 
+
+LINK - https://ucourier.github.io/PongJump-Colour/
